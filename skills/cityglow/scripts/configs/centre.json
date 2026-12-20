@@ -1,0 +1,16 @@
+{
+  "city":"合肥",
+  "center":[31.856,117.275],
+  "resolution":"4k",
+  "radius":12.4,
+  "angle":0,
+  "seed":314159,
+  "tile":1280,
+  "preview":true,
+  "strict":true,
+  "roads":1.27,
+  "buildings":1.22,
+  "bloom":1.04,
+  "exposure":1.12,
+  "output":"output/Hefei-Centre-4K.png"
+}

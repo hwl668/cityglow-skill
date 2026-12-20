@@ -1,0 +1,25 @@
+{
+  "city": "屯溪",
+  "center": [
+    29.709,
+    118.3008
+  ],
+  "radius": 1.91,
+  "resolution": "3840x2560",
+  "angle": 0,
+  "architecture": true,
+  "riverfront": true,
+  "infill": true,
+  "tilt": 10,
+  "samples": 4,
+  "seed": 314159,
+  "tile": 1280,
+  "roads": 2.14,
+  "buildings": 1.16,
+  "exposure": 1.36,
+  "bloom": 1.02,
+  "grain": 1.9,
+  "preview": true,
+  "strict": true,
+  "output": "output/Tunxi-Sanjiangkou.png"
+}

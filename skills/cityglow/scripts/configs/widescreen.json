@@ -1,0 +1,12 @@
+{
+  "city":"合肥",
+  "center":[31.832,117.269],
+  "resolution":"8k",
+  "radius":21.35,
+  "angle":0,
+  "seed":314159,
+  "tile":1536,
+  "preview":true,
+  "strict":true,
+  "output":"output/Hefei-Wide-8K.png"
+}

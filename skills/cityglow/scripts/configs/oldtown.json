@@ -1,0 +1,22 @@
+{
+  "city": "合肥",
+  "center": [
+    31.863,
+    117.285
+  ],
+  "radius": 5.4,
+  "resolution": "3840x2400",
+  "architecture": true,
+  "tilt": 0,
+  "samples": 3,
+  "seed": 314159,
+  "tile": 1280,
+  "roads": 1.24,
+  "buildings": 1.08,
+  "exposure": 1.1,
+  "bloom": 1.1,
+  "grain": 1.85,
+  "preview": true,
+  "strict": true,
+  "output": "output/Hefei-OldTown.png"
+}

@@ -1,0 +1,8 @@
+{
+  "defaults": {"resolution": "1080p", "seed": 314159, "strict": true},
+  "jobs": [
+    {"city": "Hefei", "center": [31.855, 117.285], "radius": 9.7, "angle": -7,
+     "output": "output/Hefei-Centre-1080p.png"},
+    {"city": "Tianjin", "radius": 14, "output": "output/Tianjin-1080p.png"}
+  ]
+}

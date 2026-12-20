@@ -1,0 +1,25 @@
+{
+  "city": "屯溪",
+  "center": [
+    29.7087,
+    118.306
+  ],
+  "radius": 4.02,
+  "resolution": "2880x3840",
+  "angle": 0,
+  "architecture": true,
+  "riverfront": true,
+  "infill": true,
+  "tilt": 0,
+  "samples": 3,
+  "seed": 314159,
+  "tile": 1280,
+  "roads": 1.78,
+  "buildings": 1.58,
+  "exposure": 1.47,
+  "bloom": 1.06,
+  "grain": 1.9,
+  "preview": true,
+  "strict": true,
+  "output": "output/Tunxi-Portrait.png"
+}

@@ -1,0 +1,23 @@
+{
+  "city": "合肥",
+  "center": [
+    31.812,
+    117.221
+  ],
+  "radius": 3.5,
+  "resolution": "3840x2880",
+  "angle": 0,
+  "architecture": true,
+  "tilt": 16,
+  "samples": 4,
+  "seed": 314159,
+  "tile": 1280,
+  "roads": 1.12,
+  "buildings": 1,
+  "exposure": 1.09,
+  "bloom": 1.06,
+  "grain": 1.85,
+  "preview": true,
+  "strict": true,
+  "output": "output/Hefei-SwanLake.png"
+}

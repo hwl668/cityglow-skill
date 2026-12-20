@@ -1,0 +1,4 @@
+interface:
+  display_name: "CityGlow 城市夜景"
+  short_description: "用真实道路、河流和建筑轮廓渲染城市俯瞰夜景与街区特写"
+  default_prompt: "使用 $cityglow 生成黄山市屯溪三江口的夜景，先看构图，再导出高清图和老街原尺寸局部。"

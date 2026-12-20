@@ -1,0 +1,23 @@
+{
+  "city": "合肥",
+  "center": [
+    31.825,
+    117.275
+  ],
+  "radius": 18.8,
+  "resolution": "3840x4800",
+  "angle": 0,
+  "architecture": true,
+  "tilt": 0,
+  "samples": 3,
+  "seed": 314159,
+  "tile": 1280,
+  "roads": 1.2,
+  "buildings": 1.14,
+  "exposure": 1.18,
+  "bloom": 1.06,
+  "grain": 1.85,
+  "preview": true,
+  "strict": true,
+  "output": "output/Hefei-Buildings.png"
+}

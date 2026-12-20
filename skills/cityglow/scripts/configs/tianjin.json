@@ -1,0 +1,11 @@
+{
+  "city":"天津",
+  "resolution":"4K",
+  "radius":14,
+  "angle":0,
+  "seed":314159,
+  "tile":1280,
+  "preview":true,
+  "strict":true,
+  "output":"output/Tianjin-4K.png"
+}
