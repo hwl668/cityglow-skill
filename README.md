@@ -2,9 +2,14 @@
 
 让 Codex 查找白天卫星影像，核对城市范围，再叠加真实路网、河流和建筑轮廓，渲染暖金道路与冷色楼群。可以只找底图，也可以完成选景、试渲染、高清输出和局部检查。
 
-[![屯溪入夜。卫星图过渡到地形与水系，路网和建筑依次亮起，镜头推向镇海桥与屯溪老街。点击播放高清短片](examples/CityGlow-Tunxi.webp)](https://raw.githubusercontent.com/hwl668/cityglow-skill/main/examples/CityGlow-Tunxi.mp4)
+<a href="https://raw.githubusercontent.com/hwl668/cityglow-skill/main/examples/CityGlow-Tunxi.mp4">
+  <picture>
+    <source type="image/avif" srcset="examples/CityGlow-Tunxi.avif">
+    <img src="examples/CityGlow-Tunxi.webp" width="1920" alt="屯溪入夜。卫星图过渡到地形与水系，路网和建筑依次亮起，镜头推向镇海桥与屯溪老街。">
+  </picture>
+</a>
 
-**《屯溪入夜》** · [观看配乐完整版](https://raw.githubusercontent.com/hwl668/cityglow-skill/main/examples/CityGlow-Tunxi.mp4) · 18 秒 · 1080p · 60 fps
+**《屯溪入夜》** · 18 秒 · [原尺寸动图 · 1080p 30 fps](https://raw.githubusercontent.com/hwl668/cityglow-skill/main/examples/CityGlow-Tunxi.avif) · [下载配乐版 · 1080p 60 fps](https://raw.githubusercontent.com/hwl668/cityglow-skill/main/examples/CityGlow-Tunxi.mp4)
 
 从一张白天的卫星图出发，看横江与率水勾出三江口。金色的灯光从镇海桥沿路网铺开，镜头沿新安江推进，停在屯溪老街上空。夜间照明与车灯是程序模拟，使用下方同一地区的地理数据。
 
@@ -70,7 +75,7 @@ python tools/demo.py
 python tools/preview.py
 ```
 
-[地图动画](tools/demo.py)按地理坐标对齐两幅夜景和白天底图，从路网计算亮灯顺序，按弧长移动模拟车灯。[着色器](tools/reveal.frag)逐帧合成水岸、等高线、楼顶和灯光。[原创配乐](tools/soundtrack.py)用振荡器、滤波噪声和混响合成。MP4 包含音轨，README 使用静音循环 WebP。两种格式均写入 `examples/`。
+[地图动画](tools/demo.py)按地理坐标对齐两幅夜景和白天底图，从路网计算亮灯顺序，按弧长移动模拟车灯。[着色器](tools/reveal.frag)逐帧合成水岸、等高线、楼顶和灯光。[原创配乐](tools/soundtrack.py)用振荡器、滤波噪声和混响合成。MP4 包含音轨。[预览脚本](tools/preview.py)从原片直接导出 1080p、30 fps 的静音循环 AVIF，另存一份 WebP 供不支持 AVIF 的浏览器使用。三个文件均写入 `examples/`。
 
 本机验证环境为 Windows、OpenGL 3.3、MinGW-w64 和系统字体。短片额外需要支持独立上下文的 OpenGL 3.3 驱动。中文标题优先用 Noto Serif SC，正文用微软雅黑，缺省文件名与替代字体见 [demo_type.py](tools/demo_type.py)。可用 `CITYGLOW_FONTS` 指向本机字体目录。若只制作静态夜景，无需安装视频依赖。
 

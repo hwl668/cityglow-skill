@@ -13,7 +13,7 @@ def files(directory):
             continue
         if (
             path.suffix
-            in {".md", ".py", ".cpp", ".txt", ".yaml", ".json", ".jpg", ".webp", ".mp4", ".frag"}
+            in {".md", ".py", ".cpp", ".txt", ".yaml", ".json", ".jpg", ".webp", ".avif", ".mp4", ".frag"}
             or path.name == "LICENSE"
         ):
             yield path
